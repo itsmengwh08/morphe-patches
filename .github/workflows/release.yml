@@ -39,6 +39,9 @@ jobs:
             https://github.com/ElectroHeavenVN/ZaloXposed/releases/download/nightly/ZaloXposed-app-release.apk
 
       - name: Build
+        env:
+          GITHUB_ACTOR: ${{ github.actor }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: ./gradlew :patches:buildAndroid --no-daemon
 
       - name: Upload binaries
