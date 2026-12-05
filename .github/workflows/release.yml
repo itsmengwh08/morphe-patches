@@ -1,4 +1,4 @@
-name: Build3
+name: Build ZaloVX
 
 on:
   workflow_dispatch:
@@ -36,7 +36,7 @@ jobs:
           mkdir -p patches/src/main/resources/modules
           curl -fL --retry 3 \
             -o patches/src/main/resources/modules/app-release.apk \
-            https://github.com/ElectroHeavenVN/ZaloXposed/releases/download/nightly/ZaloXposed-app-release.apk
+            https://github.com/qwocdat/ZaloXposed/releases/download/v-dx-d84630d-20261123-0547/ZaloXposed-app-release.apk
 
       - name: Build
         env:
